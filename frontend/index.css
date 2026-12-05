@@ -6,6 +6,8 @@
     width:300px;
     margin-left :auto;
     margin-right :auto;
+    margin-top : 20px;
+ 
 }
 #card img
 {
@@ -13,8 +15,24 @@
 }
 #card button {
     width : 70%;
-    border-radius : 6px;
     padding :4px;
     margin-bottom :4px;
+    border-radius: 10px;
 
 }
+#navbar 
+{
+    text-align: center;
+    border-radius: 4px;
+    background-color: bisque;
+    border-style: solid;
+    padding :10px;
+}
+
+#navbar a{
+    padding :10px;
+    text-decoration: none;
+}
+ body{
+    margin :0px;
+ }
